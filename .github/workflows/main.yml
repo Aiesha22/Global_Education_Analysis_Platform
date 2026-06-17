@@ -21,7 +21,7 @@ jobs:
           npm install playwright
           npx playwright install chromium
 
-      - name: Open Seismic Risk Engine in browser
+      - name: Global education analysis platform
         env:
           APP_URL: ${{ secrets.STREAMLIT_APP_URL }}
         run: |
